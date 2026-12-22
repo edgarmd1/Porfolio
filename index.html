@@ -1,350 +1,450 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-profile="support" data-lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edgar Mesa Domínguez</title>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <title>Edgar Mesa Domínguez — Soporte IT & Técnico Audiovisual</title>
+    <meta name="description" content="Portfolio de Edgar Mesa Domínguez: Técnico de Soporte IT / Helpdesk (N1), Técnico Informático y Audiovisual, y Graduado en Diseño y Desarrollo de Videojuegos (CITM-UPC).">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="game-style">
-    <header class="game-header">
-        <h1>Edgar Mesa Domínguez</h1>
-        <nav>
-            <ul class="nav-menu">
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#videos">Videos</a></li>
-            </ul>
-        </nav>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <!-- Header / Navbar -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Edgar Mesa Domínguez">
+                <span class="brand-mark">EM</span>
+                <span class="brand-text">Edgar Mesa</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+                    <li><a href="#skills" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+                    <li><a href="#education" data-i18n="nav.education">Educación</a></li>
+                    <li><a href="#videos" data-i18n="nav.videos">Vídeos</a></li>
+                    <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
+                </ul>
+
+                <div class="lang-switch" role="group" aria-label="Selector de idioma">
+                    <button type="button" class="lang-btn is-active" data-lang-btn="es" aria-pressed="true">ES</button>
+                    <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+                </div>
+            </nav>
+        </div>
     </header>
 
-    <section class="profile">
-        <img src="tu-foto.jpg" alt="Foto de perfil" class="profile-pic">
-        <p>Hello! I'm Edgar, a design and video game developer student at CITM-UPC University.</p>
-    </section>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="about">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-meta">
+                        <span class="status-pill">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span data-i18n="hero.location">Área metropolitana de Barcelona</span>
+                        </span>
+                        <span class="mono-pill" id="hero-meta-tag">Helpdesk · N1</span>
+                    </div>
 
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>I am passionate about video games. I love programming, creating 3D models, and working on video editing
-            projects.</p>
-    </section>
+                    <h1 class="hero-title">Edgar Mesa<br>Domínguez</h1>
 
-    <section class="buttons">
-        <a href="https://www.linkedin.com/in/edgar-mesa-dominguez-386243270/" target="_blank"
-            class="button linkedin">LinkedIn</a>
-        <a href="https://github.com/edgarmd1" target="_blank" class="button github">GitHub</a>
-    </section>
+                    <!-- Interactive Profile Switcher -->
+                    <div class="profile-switcher-wrap">
+                        <span class="switcher-label" data-i18n="hero.switchLabel">Ver perfil profesional</span>
+                        <div class="profile-switcher" role="tablist" aria-label="Selector de perfil profesional">
+                            <span class="switcher-indicator" aria-hidden="true"></span>
+                            <button type="button" class="profile-tab is-active" role="tab" id="tab-support" data-profile-btn="support" aria-selected="true">
+                                <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                    <path d="M8 21h8"></path>
+                                    <path d="M12 17v4"></path>
+                                    <path d="m9 10 2 2 4-4"></path>
+                                </svg>
+                                <span data-i18n="tabs.support">Soporte IT / Helpdesk</span>
+                            </button>
+                            <button type="button" class="profile-tab" role="tab" id="tab-av" data-profile-btn="av" aria-selected="false">
+                                <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 20h16"></path>
+                                    <path d="M6 16v-4"></path>
+                                    <path d="M10 16V8"></path>
+                                    <path d="M14 16v-6"></path>
+                                    <path d="M18 16V5"></path>
+                                </svg>
+                                <span data-i18n="tabs.av">Informático y Audiovisual</span>
+                            </button>
+                        </div>
+                    </div>
 
-    <section id="projects" class="projects">
-        <h2>My Projects</h2>
-        <div class="project-grid">
-            <div class="project-card" onclick="openModal('modal1')">
-                <img src="images/VR-ElTuerto/Logo.png" alt="Escape Room VR" class="project-image">
-                <h3>Escape Room VR - Los rituales de Bill "El tuerto"</h3>
-                <p>A VR escape room made with Unity and OpenXR.</p>
-                <div class="project-links">
-                    <a href="https://github.com/GoForce-Games/EscapeRoomVR" target="_blank" class="project-link"
-                        onclick="event.stopPropagation()">View Project</a>
-                    <a href="https://youtu.be/3NLcU8DKELo" target="_blank" class="project-link"
-                        onclick="event.stopPropagation()">View Trailer</a>
+                    <p class="hero-role" id="hero-role"></p>
+                    <p class="hero-summary" id="hero-summary"></p>
+
+                    <ul class="hero-highlights" id="hero-highlights"></ul>
+
+                    <div class="hero-actions">
+                        <a href="cv-edgar-mesa-dominguez-cas.pdf" target="_blank" rel="noopener" class="btn btn-primary" id="hero-cv-view">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                            </svg>
+                            <span id="hero-cv-label">Ver CV activo (PDF)</span>
+                        </a>
+                        <a href="cv-edgar-mesa-dominguez-cas.pdf" download class="btn btn-secondary" id="hero-cv-download">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span data-i18n="hero.download">Descargar PDF</span>
+                        </a>
+                        <div class="hero-socials">
+                            <a href="https://www.linkedin.com/in/edgar-mesa-dominguez-386243270/" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn" title="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/edgarmd1" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub" title="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Profile Card -->
+                <aside class="hero-card" aria-label="Resumen rápido">
+                    <div class="portrait-frame">
+                        <img src="tu-foto.jpg" alt="Edgar Mesa Domínguez" class="portrait-img">
+                        <div class="portrait-badge" id="portrait-badge">N1 · IT</div>
+                    </div>
+
+                    <div class="quick-specs">
+                        <div class="spec-row">
+                            <span class="spec-label" data-i18n="card.degreeLabel">Formación</span>
+                            <span class="spec-value" data-i18n="card.degreeValue">Videojuegos · CITM-UPC</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label" data-i18n="card.languagesLabel">Idiomas</span>
+                            <span class="spec-value">ES · CA · EN (B2)</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-label" data-i18n="card.mobilityLabel">Movilidad</span>
+                            <span class="spec-value" data-i18n="card.mobilityValue">Carnet B · Coche propio</span>
+                        </div>
+                        <div class="spec-row spec-email-row">
+                            <span class="spec-label">Email</span>
+                            <button type="button" class="copy-email-inline" data-copy-email="edgar.mesa.dominguez@gmail.com">
+                                <span>edgar.mesa.dominguez@gmail.com</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Dual CV Download Strip -->
+        <section class="section cv-strip" id="cv">
+            <div class="container">
+                <div class="section-head compact">
+                    <span class="section-eyebrow" data-i18n="cv.eyebrow">Curriculum Vitae</span>
+                    <h2 data-i18n="cv.title">Dos perfiles, dos CV en PDF</h2>
+                </div>
+
+                <div class="cv-cards">
+                    <article class="cv-card" data-cv-card="support">
+                        <div class="cv-card-top">
+                            <div>
+                                <span class="cv-tag">cv-edgar-mesa-dominguez-cas.pdf</span>
+                                <h3 data-i18n="cv.supportTitle">Soporte IT · Helpdesk / Service Desk (N1)</h3>
+                            </div>
+                            <button type="button" class="cv-activate-btn" data-profile-btn="support" data-i18n="cv.activateSupport">Ver perfil</button>
+                        </div>
+                        <p data-i18n="cv.supportDesc">Enfocado en atención y diagnóstico de incidencias N1, instalación y configuración de Linux, Windows y macOS, hardware, periféricos y redes.</p>
+                        <div class="cv-card-actions">
+                            <a href="cv-edgar-mesa-dominguez-cas.pdf" target="_blank" rel="noopener" class="cv-link">
+                                <span data-i18n="cv.open">Abrir PDF</span> →
+                            </a>
+                            <a href="cv-edgar-mesa-dominguez-cas.pdf" download class="cv-link muted">
+                                <span data-i18n="cv.download">Descargar</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="cv-card" data-cv-card="av">
+                        <div class="cv-card-top">
+                            <div>
+                                <span class="cv-tag">cv-edgar-mesa-dominguez-castellano.pdf</span>
+                                <h3 data-i18n="cv.avTitle">Técnico Informático y Audiovisual</h3>
+                            </div>
+                            <button type="button" class="cv-activate-btn" data-profile-btn="av" data-i18n="cv.activateAv">Ver perfil</button>
+                        </div>
+                        <p data-i18n="cv.avDesc">Enfocado en infraestructura audiovisual, audio y vídeo sobre IP, conmutadores de red, producción en directo (Yamaha TF1) y automatización con OBS, Companion y Stream Deck.</p>
+                        <div class="cv-card-actions">
+                            <a href="cv-edgar-mesa-dominguez-castellano.pdf" target="_blank" rel="noopener" class="cv-link">
+                                <span data-i18n="cv.open">Abrir PDF</span> →
+                            </a>
+                            <a href="cv-edgar-mesa-dominguez-castellano.pdf" download class="cv-link muted">
+                                <span data-i18n="cv.download">Descargar</span>
+                            </a>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="project-card" onclick="openModal('modal2')">
-                <img src="images/CF/1.MainMenu&Settings.webm" alt="Warhammer" class="project-image">
-                <h3>Warhammer 40,000: The Last Marine</h3>
-                <p>UI Programmer with Lua and C++. I also was in charge of UI Module in his first version</p>
-                <div class="project-links">
-                    <a href="https://github.com/Burned-Games/W40K-TLM" target="_blank" class="project-link"
-                        onclick="event.stopPropagation()">View Game</a>
-                    <a href="https://github.com/Burned-Games/Coffee-Engine/tree/Alpha1" target="_blank"
-                        class="project-link" onclick="event.stopPropagation()">View UI Module</a>
+        <!-- Experience Section (Dynamic per Profile) -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow" data-i18n="experience.eyebrow">Trayectoria</span>
+                    <div class="section-head-row">
+                        <h2 data-i18n="experience.title">Experiencia laboral</h2>
+                        <span class="active-profile-badge" id="experience-badge"></span>
+                    </div>
+                </div>
+
+                <div class="timeline" id="experience-timeline"></div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section (Dynamic per Profile) -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow" data-i18n="skills.eyebrow">Competencias</span>
+                    <div class="section-head-row">
+                        <h2 data-i18n="skills.title">Habilidades técnicas</h2>
+                        <span class="active-profile-badge" id="skills-badge"></span>
+                    </div>
+                </div>
+
+                <div class="skills-grid" id="skills-grid"></div>
+            </div>
+        </section>
+
+        <!-- Featured Project (Escape from Shining - TFG 2026) -->
+        <section class="section" id="featured">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow" data-i18n="featured.eyebrow">Proyecto destacado · TFG 2026</span>
+                    <h2>Escape from Shining</h2>
+                </div>
+
+                <article class="featured-card">
+                    <div class="featured-visual" aria-hidden="true">
+                        <div class="signal-box">
+                            <span class="signal-line">MR · XR</span>
+                            <span class="signal-title">META QUEST 3</span>
+                            <div class="signal-nodes">
+                                <span>Arduino</span>
+                                <span class="node-arrow">↔</span>
+                                <span>DMX512</span>
+                            </div>
+                            <span class="signal-year">TFG · 2026</span>
+                        </div>
+                    </div>
+                    <div class="featured-body">
+                        <div class="featured-meta">
+                            <span class="mono-pill">2026</span>
+                            <span class="mono-pill" data-i18n="featured.type">Trabajo de Fin de Grado · CITM, UPC</span>
+                        </div>
+                        <p class="featured-desc" id="featured-desc"></p>
+                        <ul class="featured-bullets" id="featured-bullets"></ul>
+                        <div class="pill-row">
+                            <span class="tech-pill">Meta Quest 3</span>
+                            <span class="tech-pill">Unity</span>
+                            <span class="tech-pill">OpenXR</span>
+                            <span class="tech-pill">Arduino</span>
+                            <span class="tech-pill">DMX512</span>
+                            <span class="tech-pill">VR / MR / XR</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Video Game & XR Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow" data-i18n="projects.eyebrow">Portfolio técnico y videojuegos</span>
+                    <h2 data-i18n="projects.title">Otros proyectos</h2>
+                    <p class="section-sub" data-i18n="projects.subtitle">Proyectos de desarrollo, motores propios, UI y realidad virtual realizados durante el grado. Haz clic en cualquiera para ver los detalles.</p>
+                </div>
+
+                <div class="project-grid" id="project-grid"></div>
+            </div>
+        </section>
+
+        <!-- Education, Languages & Interests -->
+        <section class="section" id="education">
+            <div class="container edu-grid">
+                <div class="edu-col">
+                    <div class="section-head compact">
+                        <span class="section-eyebrow" data-i18n="education.eyebrow">Formación</span>
+                        <h2 data-i18n="education.title">Educación</h2>
+                    </div>
+                    <div class="edu-list" id="education-list"></div>
+                </div>
+
+                <div class="edu-col">
+                    <div class="section-head compact">
+                        <span class="section-eyebrow" data-i18n="extras.eyebrow">Más información</span>
+                        <h2 data-i18n="extras.title">Idiomas e intereses</h2>
+                    </div>
+
+                    <div class="info-card">
+                        <h3 data-i18n="extras.languagesTitle">Idiomas</h3>
+                        <ul class="lang-list" id="languages-list"></ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h3 data-i18n="extras.interestsTitle">Intereses</h3>
+                        <div class="pill-row" id="interests-list"></div>
+                    </div>
+
+                    <div class="info-card">
+                        <h3 data-i18n="extras.additionalTitle">Datos adicionales</h3>
+                        <p class="additional-text" id="additional-text"></p>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="project-card" onclick="openModal('modal3')">
-                <img src="images/Bomberman/panic.jpeg" alt="Bomberman" class="project-image">
-                <h3>Panic Bomber</h3>
-                <p>An adaptation of the classic NeoGeo classic game maded in SDL.</p>
-                <div class="project-links">
-                    <a href="https://github.com/GoForce-Games/Projecte-1?tab=readme-ov-file" target="_blank"
-                        class="project-link" onclick="event.stopPropagation()">View Project</a>
-                    <a href="https://www.youtube.com/watch?v=Yhkm3mUeZbE" target="_blank" class="project-link"
-                        onclick="event.stopPropagation()">View Trailer</a>
+        <!-- Videos -->
+        <section class="section" id="videos">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow" data-i18n="videos.eyebrow">Demostraciones</span>
+                    <h2 data-i18n="videos.title">Vídeos</h2>
+                </div>
+
+                <div class="video-grid">
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/Jo7VGNBtSF8" title="Vídeo de proyecto 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/rDl0zexHj9o" title="Vídeo de proyecto 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-frame">
+                        <iframe src="https://www.youtube.com/embed/RoRv3CJG08E" title="Vídeo de proyecto 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="project-card" onclick="openModal('modal4')">
-                <img src="images/AK/Arkanoid.jpg" alt="Bomberman" class="project-image">
-                <h3>Arkanoid made in Unity</h3>
-                <p>A classic Arkanoid game remake developed in Unity with modern features.</p>
-                <div class="project-links">
-                    <a href="https://github.com/CITM-MOBILE-DEVICES-TERRASSA/Arkanoid_EdgarMesaDominguez"
-                        target="_blank" class="project-link" onclick="event.stopPropagation()">View Project</a>
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-panel">
+                    <div class="contact-info">
+                        <span class="section-eyebrow" data-i18n="contact.eyebrow">Hablemos</span>
+                        <h2 data-i18n="contact.title">Contacto</h2>
+                        <p data-i18n="contact.subtitle">Disponible para oportunidades en soporte IT / Helpdesk (N1), infraestructura audiovisual y producción en directo, o proyectos técnicos.</p>
+
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <span class="contact-label">Email</span>
+                                <div class="contact-value-row">
+                                    <a href="mailto:edgar.mesa.dominguez@gmail.com">edgar.mesa.dominguez@gmail.com</a>
+                                    <button type="button" class="mini-copy-btn" data-copy-email="edgar.mesa.dominguez@gmail.com" data-i18n="contact.copy">Copiar</button>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-label" data-i18n="contact.phoneLabel">Teléfono</span>
+                                <a href="tel:+34609446061">+34 609 44 60 61</a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-label" data-i18n="contact.locationLabel">Ubicación</span>
+                                <span data-i18n="hero.location">Área metropolitana de Barcelona</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-cvs">
+                        <h3 data-i18n="contact.cvHeading">Descargar CV</h3>
+                        <a href="cv-edgar-mesa-dominguez-cas.pdf" target="_blank" rel="noopener" class="contact-cv-link">
+                            <div>
+                                <strong data-i18n="cv.supportTitle">Soporte IT · Helpdesk / Service Desk (N1)</strong>
+                                <span>cv-edgar-mesa-dominguez-cas.pdf</span>
+                            </div>
+                            <span class="arrow">↗</span>
+                        </a>
+                        <a href="cv-edgar-mesa-dominguez-castellano.pdf" target="_blank" rel="noopener" class="contact-cv-link">
+                            <div>
+                                <strong data-i18n="cv.avTitle">Técnico Informático y Audiovisual</strong>
+                                <span>cv-edgar-mesa-dominguez-castellano.pdf</span>
+                            </div>
+                            <span class="arrow">↗</span>
+                        </a>
+                        <div class="contact-socials">
+                            <a href="https://www.linkedin.com/in/edgar-mesa-dominguez-386243270/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
+                            <a href="https://github.com/edgarmd1" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
+    </main>
 
-            <div class="project-card" onclick="openModal('modal5')">
-                <img src="images/OMG/screenshot1.png" alt="Bomberman" class="project-image">
-                <h3>Oh my Ghost</h3>
-                <p>A SDL C++ game with fun gameplay</p>
-                <div class="project-links">
-                    <a href="https://github.com/DumBell-Games/Oh-my-ghost" target="_blank" class="project-link"
-                        onclick="event.stopPropagation()">View Project</a>
-                    <a href="https://youtu.be/jkjdR7SrFMI" target="_blank" class="project-link"
-                        onclick="event.stopPropagation()">View Trailer</a>
-                </div>
-            </div>
-
-            <div class="project-card" onclick="openModal('modal6')">
-                <img src="images/FB/screenshot2.png" alt="Furious Bald" class="project-image">
-                <h3>Furious Bald</h3>
-                <p>A C++ and SDL platformer game based on Super Mario.</p>
-                <div class="project-links">
-                    <a href="https://github.com/ClaseAltaGames/DDV_Platformer_SDL_Game" target="_blank"
-                        class="project-link" onclick="event.stopPropagation()">View Project</a>
-                </div>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Edgar Mesa Domínguez. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+            <div class="footer-links">
+                <a href="cv-edgar-mesa-dominguez-cas.pdf" target="_blank" rel="noopener" data-i18n="footer.cvSupport">CV Soporte IT</a>
+                <a href="cv-edgar-mesa-dominguez-castellano.pdf" target="_blank" rel="noopener" data-i18n="footer.cvAv">CV Audiovisual</a>
+                <a href="#top" data-i18n="footer.top">Volver arriba ↑</a>
             </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- Modales -->
-    <div id="modal1" class="modal">
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
         <div class="modal-content">
-            <span class="close" onclick="closeModal('modal1')">&times;</span>
-            <h3>Escape Room VR - Los rituales de Bill "El tuerto"</h3>
-            <img src="images/VR-ElTuerto/Logo.png" alt="Escape Room VR" class="modal-image">
-            <div class="modal-description">
-                Bill “One-Eyed” was a serial killer who followed meticulous rituals when it came to ending his victims’
-                lives. For years, the police were on his trail, searching for clues to catch him, but whenever they
-                seemed close to discovering one, the person involved would begin to lose their mind and eventually take
-                their own life.
-
-                Will you be the one to solve the mystery?
-            </div>
+            <button type="button" class="modal-close" data-close-modal aria-label="Cerrar">&times;</button>
+            <div class="modal-media" id="modal-media"></div>
+            <h3 id="modal-title"></h3>
+            <p class="modal-description" id="modal-description"></p>
             <div class="modal-tech">
-                <h4>Technologies Used:</h4>
-                <p>Unity 3D, OpenXR, C#, VR SDK, 3D Modeling, Sound Design</p>
+                <h4 data-i18n="modal.tech">Tecnologías</h4>
+                <div class="pill-row" id="modal-tech"></div>
             </div>
-            <div class="modal-links">
-                <a href="https://github.com/GoForce-Games/EscapeRoomVR" target="_blank" class="project-link">View
-                    Project</a>
-                <a href="https://youtu.be/3NLcU8DKELo" target="_blank" class="project-link">View Trailer</a>
-            </div>
+            <div class="modal-links" id="modal-links"></div>
         </div>
     </div>
 
-    <div id="modal2" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('modal2')">&times;</span>
-            <h3>Warhammer 40,000: The Last Marine</h3>
-            <img src="images/CF/1.MainMenu&Settings.gif" alt="Warhammer" class="modal-image">
-            <div class="modal-description">
-                During development, I focused on implementing and polishing the UI screens. I created the main menu with
-                animated elements, visual feedback on buttons, settings with audio and full screen options and logic to
-                handle saved games, including continuing from the correct level when a save exists. I also developed the
-                pause menu with access to controls and settings, ensuring values like audio and fullscreen persist
-                across sessions. Additionally, I implemented a scrolling credits screen with speed control and
-                redesigned the loading screen and lose screen.
-
-                Beyond screen logic, I have been implementing the engine’s first UI module by adding essential features
-                such as buttons, sliders, toggles, anchor points, sorting layers, and support for parent-child
-                hierarchies. The UI system uses an independent transform structure that handles position, scaling, and
-                alignment, and supports dynamic 2D texture rendering for clean integration of UI components.
-            </div>
-            <div class="modal-tech">
-                <h4>Technologies Used:</h4>
-                <p>C++, Lua, Custom Game Engine, UI Design, Menu Systems</p>
-            </div>
-            <div class="modal-links">
-                <a href="https://github.com/Burned-Games/W40K-TLM" target="_blank" class="project-link">View Game</a>
-                <a href="https://github.com/Burned-Games/Coffee-Engine/tree/Alpha1" target="_blank"
-                    class="project-link">View UI Module</a>
-            </div>
-        </div>
+    <!-- Image Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+        <img id="lightbox-img" src="" alt="">
     </div>
 
-    <div id="modal3" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('modal3')">&times;</span>
-            <h3>Panic Bomber</h3>
-            <img src="images/Bomberman/panic.jpeg" alt="Bomberman" class="modal-image">
-            <div class="modal-description">
-                Panic Bomber is a puzzle game derived from the Bomberman series. In this game, groups of 3 Bomberman
-                blocks will fall from the top of the screen, and your job is to make them disappear by forming
-                horizontal, vertical and diagonal lines with at least 3 blocks of the same color. The goal is to create
-                chains of explosions that eliminate several blocks at once and earn more points. The key to victory lies
-                in learning how to trigger chain reactions by eliminating blocks. In this way, the bar of the giant bomb
-                will fill up faster. This bomb is so powerful that when one falls, it eliminates a lot of blocks in one
-                go. This game supports single-player and two-player modes. Panic Bomber, originally released for PC
-                Engine arcades, has been released for various consoles and platforms over the years, and is known for
-                its fast-paced and addictive gameplay.
-            </div>
-            <div class="modal-tech">
-                <h4>Technologies Used:</h4>
-                <p>C++, SDL2, ImGui, OpenGL</p>
-            </div>
-            <div class="modal-links">
-                <a href="https://github.com/GoForce-Games/Projecte-1?tab=readme-ov-file" target="_blank"
-                    class="project-link" onclick="event.stopPropagation()">View Project</a>
-                <a href="https://www.youtube.com/watch?v=Yhkm3mUeZbE" target="_blank" class="project-link"
-                    onclick="event.stopPropagation()">View Trailer</a>
-            </div>
-        </div>
-    </div>
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-    <div id="modal4" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('modal4')">&times;</span>
-            <h3>Arkanoid made in Unity</h3>
-            <img src="images/AK/Arkanoid.jpg" alt="Bomberman" class="modal-image">
-            <div class="modal-description">
-                A modern remake of the classic Arkanoid game with enhanced graphics, power-ups, and smooth gameplay
-                mechanics. Features multiple levels, particle effects, and responsive controls optimized for mobile
-                devices.
-            </div>
-            <div class="modal-tech">
-                <h4>Technologies Used:</h4>
-                <p>Unity 3D, C#, Mobile Development, Physics2D, Particle Systems</p>
-            </div>
-            <div class="modal-links">
-                <a href="https://github.com/CITM-MOBILE-DEVICES-TERRASSA/Arkanoid_EdgarMesaDominguez" target="_blank"
-                    class="project-link">View Project</a>
-            </div>
-        </div>
-    </div>
-
-    <div id="modal5" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('modal5')">&times;</span>
-            <h3>Oh my Ghost</h3>
-            <img src="images/OMG/screenshot3.png" alt="Bomberman" class="modal-image">
-            <div class="modal-description">
-                Oh my Ghost! is an action RPG video game that utilizes body possession to gain abilities and engage in
-                turn-based battles. Created during the Project II course by Dumbell Games, a group of video game and art
-                students at CITM, the game presents a narrative that critiques the functioning of modern society through
-                a fictional society of animals governed by superheroes. This contrast between a cartoonish, fun, and
-                seemingly innocent aesthetic, and the presence of adult themes and sharp, crude humor offers a unique
-                and provocative experience.
-            </div>
-            <div class="modal-tech">
-                <h4>Technologies Used:</h4>
-                <p>C++, SDL2, Game Physics, Sprite Animation, Audio Systems</p>
-            </div>
-            <div class="modal-links">
-                <a href="https://github.com/DumBell-Games/Oh-my-ghost" target="_blank" class="project-link">View
-                    Project</a>
-                <a href="https://youtu.be/jkjdR7SrFMI" target="_blank" class="project-link"
-                    onclick="event.stopPropagation()">View Trailer</a>
-            </div>
-        </div>
-    </div>
-
-    <div id="modal6" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal('modal6')">&times;</span>
-            <h3>Furious Bald</h3>
-            <img src="images/FB/screenshot3.png" alt="Furious Bald" class="modal-image">
-            <div class="modal-description">
-                A platformer game inspired by Super Mario Bros, built entirely in C++ and SDL. Features classic
-                platforming mechanics, collision detection, level progression, and retro-style graphics with modern
-                polish.
-            </div>
-            <div class="modal-tech">
-                <h4>Technologies Used:</h4>
-                <p>C++, SDL2, Tile-based Graphics, Collision Systems, Level Design</p>
-            </div>
-            <div class="modal-links">
-                <a href="https://github.com/ClaseAltaGames/DDV_Platformer_SDL_Game" target="_blank"
-                    class="project-link">View Project</a>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        function toggleImageSize(img) {
-            if (img.classList.contains('expanded')) {
-                img.classList.remove('expanded');
-            } else {
-                img.classList.add('expanded');
-            }
-        }
-
-        function openModal(modalId) {
-            document.getElementById(modalId).style.display = 'block';
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeModal(modalId) {
-            document.getElementById(modalId).style.display = 'none';
-            document.body.style.overflow = 'auto';
-        }
-
-        // Cerrar modal al hacer clic fuera de él
-        window.onclick = function (event) {
-            // Si se hace clic en una imagen expandida, la contraemos
-            if (event.target.classList.contains('modal-image') && event.target.classList.contains('expanded')) {
-                event.target.classList.remove('expanded');
-                return;
-            }
-
-            const modals = document.getElementsByClassName('modal');
-            for (let i = 0; i < modals.length; i++) {
-                if (event.target == modals[i]) {
-                    modals[i].style.display = 'none';
-                    document.body.style.overflow = 'auto';
-
-                }
-            }
-        }
-
-        // Cerrar modal con la tecla Escape
-        document.addEventListener('keydown', function (event) {
-            if (event.key === 'Escape') {
-                // Primero cerrar imágenes expandidas
-                const expandedImages = document.querySelectorAll('.modal-image.expanded');
-                if (expandedImages.length > 0) {
-                    expandedImages.forEach(img => img.classList.remove('expanded'));
-                    return;
-                }
-
-                // Luego cerrar modales
-                const modals = document.getElementsByClassName('modal');
-                for (let i = 0; i < modals.length; i++) {
-                    if (modals[i].style.display === 'block') {
-                        modals[i].style.display = 'none';
-                        document.body.style.overflow = 'auto';
-                        break;
-                    }
-                }
-            }
-        });
-    </script>
-
-
-
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-        <ul>
-            <li>Email: <a href="mailto:edgar.mesa.dominguez@gmail.com">Edgar Mesa Dominguez</a></li>
-            <h1></h1>
-            <li>Phone: +34 609 44 60 61</li>
-        </ul>
-    </section>
-
-    <section id="videos" class="videos">
-        <h2>My Videos</h2>
-        <iframe src="https://www.youtube.com/embed/Jo7VGNBtSF8" title="Video 1" allowfullscreen></iframe>
-        <iframe src="https://www.youtube.com/embed/rDl0zexHj9o" title="Video 2" allowfullscreen></iframe>
-        <iframe src="https://www.youtube.com/embed/RoRv3CJG08E" title="Video 3" allowfullscreen></iframe>
-    </section>
-
-    <footer class="game-footer">
-        <p>&copy; 2025 Edgar Mesa Domínguez. All rights reserved.</p>
+    <script src="scripts.js"></script>
 </body>
 
 </html>
